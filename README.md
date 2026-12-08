@@ -1,9 +1,9 @@
 # cisc-121-project
 
 # Move-In Packing Priority
-Data: a list of items/boxes (label, weight, fragility, priority). Define a single “priority score” rule.
-\\ User action: sort items by priority score so the packing/unpacking order makes sense.
-\\ App output: show the ordered packing list and visualize how items move into their final positions.
+Data: a list of items/boxes (label, weight, fragility, priority). Define a single “priority score” rule.  
+User action: sort items by priority score so the packing/unpacking order makes sense.  
+App output: show the ordered packing list and visualize how items move into their final positions.
 
 ## Demo video/gif/screenshot of test
 
