@@ -15,7 +15,7 @@ Abstraction:
 Algorithm Design:
 
 Flowchart:  
-![flowchart](CISC 121 Project - Flowchart.png)
+![flowchart](flowchart.png)
 
 ## Steps to Run
 
