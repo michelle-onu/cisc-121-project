@@ -1,1 +1,1 @@
-Gradio was used in a virtual environment in Visual Studio Code
+Gradio: https://gradio-builds.s3.amazonaws.com/cd7056eac61b508e67ac59e434f41356388e8aa7/gradio-6.33.0-py3-none-any.whl
