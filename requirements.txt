@@ -1,0 +1,1 @@
+Gradio was used in a virtual environment in Visual Studio Code
