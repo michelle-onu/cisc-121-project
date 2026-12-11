@@ -14,6 +14,9 @@ Pattern Recognition: The process of dividing the list into smaller pieces, sorti
 Abstraction:  
 Algorithm Design:
 
+Flowchart:  
+![flowchart](CISC 121 Project - Flowchart.png)
+
 ## Steps to Run
 
 The user inputs values from 1-10 for weight and fragility, which determines the level of priority the boxes hold in the queue. The algorithm will then sort through all of the inputs and outputs a sorted list.
