@@ -10,9 +10,9 @@ The sorting algorithm I will be using is Merge Sort because it is stable, meanin
 ## Problem Breakdown & Computational Thinking
 
 Decomposition: The smaller steps in my algorithm include reading package label, weight, fragility, and priority, and creating a dictionary with this data.  
-Pattern Recognition: The process of dividing the list into smaller pieces, sorting them, and merging them back together should be shown, but data collection process can be discarded.  
-Abstraction:  
-Algorithm Design:
+Pattern Recognition: User inputs are stored by the program in an array, then sorted using counter variables, while statements, and if statements.   
+Abstraction: The process of dividing the list into smaller pieces, sorting them, and merging them back together should be shown, but data collection process can be discarded.  
+Algorithm Design: The user will input values using sliders that correspond to float values, the sorting will be done behind the scenes, and the sorted list will be output.
 
 Flowchart:  
 ![flowchart](flowchart.png)
